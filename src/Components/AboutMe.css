@@ -1,0 +1,62 @@
+.about-me-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: rgba(240, 248, 255, 0.9);
+  padding: 5vw 3vw;
+  border-radius: 12px;
+  margin: 5vw auto;
+  max-width: 700px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  width: 90vw;
+  box-sizing: border-box;
+}
+
+.about-me-photo {
+  width: 40vw;
+  max-width: 320px;
+  min-width: 120px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 3px solid #4a90e2;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  display: block;
+  margin-bottom: 24px;
+}
+
+.about-me-text {
+  text-align: center;
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  line-height: 1.6;
+  word-break: break-word;
+}
+
+.about-me-text h2 {
+  margin-top: 0;
+  font-size: clamp(1.3rem, 3vw, 2rem);
+}
+
+.about-me-text p {
+  margin-bottom: 0;
+}
+
+/* Always keep image on top, even on large screens */
+@media (min-width: 700px) {
+  .about-me-section {
+    flex-direction: column;
+    align-items: center;
+    max-width: 900px;
+    padding: 40px 32px;
+  }
+  .about-me-photo {
+    margin-bottom: 24px;
+    margin-right: 0;
+    width: 320px;
+    min-width: 180px;
+    max-width: 340px;
+  }
+  .about-me-text {
+    text-align: center;
+  }
+}
