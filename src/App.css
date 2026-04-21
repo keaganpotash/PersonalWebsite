@@ -26,6 +26,17 @@ body {
   border-radius: 24px;
 }
 
+/* hide-on-scroll behavior */
+.menu-bar {
+  transition: transform 0.28s ease, opacity 0.28s ease;
+  will-change: transform, opacity;
+}
+.menu-bar.menu-hidden {
+  transform: translateY(-140%);
+  opacity: 0;
+  pointer-events: none;
+}
+
 .menu-list {
   display: flex;
   gap: 16px;
@@ -64,4 +75,27 @@ body {
 /* Add to your global CSS (e.g., App.css) */
 html {
   scroll-behavior: smooth;
+}
+
+/* Keyboard focus styles */
+:focus {
+  outline: none;
+}
+
+/* Prefer focus-visible where supported */
+:focus-visible {
+  outline: 3px solid rgba(255,255,255,0.25);
+  outline-offset: 3px;
+}
+
+.menu-list .list-group-item:focus-visible {
+  outline: 2px solid rgba(255,255,255,0.35);
+  border-radius: 20px;
+}
+
+.project-card a:focus-visible,
+.project-title-link:focus-visible,
+.project-detail a:focus-visible {
+  outline: 3px solid rgba(0,0,0,0.12);
+  outline-offset: 3px;
 }
